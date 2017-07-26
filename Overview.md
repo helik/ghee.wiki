@@ -15,14 +15,15 @@ Resource types for create/delete:
 - roles/bindings (rbac.authorization.k8s.io/v1beta1)
 - clusterroles/bindings (rbac.authorization.k8s.io/v1beta1)
 
-Ghee file:
+Gheefile:
 list of:
-\- manifest: 
-\  clusters:
-\  - cluster-name
-\  replicas:
-\    cluster-name: #replicas
-
+```
+- manifest: 
+  clusters:
+  - cluster-name
+  replicas:
+    cluster-name: #replicas
+```
 replicas applies to only deployments and statefulsets, clusters applies to all other resources
 
 --> if '*' is provided as a cluster-name, then it will apply to all clusters
