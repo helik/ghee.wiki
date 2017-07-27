@@ -24,7 +24,7 @@ list of:
   replicas:
     cluster-name: #replicas
 ```
-replicas applies to only deployments and statefulsets, clusters applies to all other resources
+replicas applies to only scalable resources (e.g. deployments and statefulsets), clusters applies to all resources
 
 --> if '*' is provided as a cluster-name, then it will apply to all clusters
 
